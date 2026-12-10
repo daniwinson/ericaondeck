@@ -83,6 +83,7 @@ a{color:var(--teal-ink)}
 .gal .more{display:none}
 .gal.open .more{display:block}
 .moreRow{display:flex;justify-content:center;margin-top:28px}
+.sub{font-size:clamp(28px,3.4vw,38px);margin-top:clamp(56px,7vw,96px)}
 .more-btn{border:1.5px solid var(--teal-ink);color:var(--teal-ink);background:transparent;cursor:pointer;font-family:inherit}
 .more-btn:hover{background:color-mix(in srgb,var(--teal) 10%,transparent)}
 .more-btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
@@ -106,7 +107,24 @@ a{color:var(--teal-ink)}
       <figure class="more"><img src="img/g/chocolates.jpg" alt="Boxes of handmade chocolates and truffles" loading="lazy"><figcaption>Handmade chocolates and truffles</figcaption></figure>
       <figure class="more"><img src="img/g/catalina-table.jpg" alt="A table set for guests with orange tulips, overlooking Avalon harbor" loading="lazy"><figcaption>Lunch set for guests at Catalina Island</figcaption></figure>
     </div>
-    <div class="moreRow"><button class="btn more-btn" id="moreBtn" type="button" aria-expanded="false" aria-controls="gal">See more photos</button></div>
+    <div class="moreRow"><button class="btn more-btn" data-target="gal" type="button" aria-expanded="false" aria-controls="gal">See more photos</button></div>
+    <h3 class="sub" id="bakery">From the bakery</h3>
+    <p class="lede">Breads, cakes, pastry and fresh pasta, made from scratch, often right in the galley.</p>
+    <div class="gal" id="gal2">
+      <figure><img src="img/g/gold-cake.jpg" alt="A round layer cake with piped rosettes and gold leaf" loading="lazy"><figcaption>Layer cake with buttercream rosettes and gold leaf</figcaption></figure>
+      <figure><img src="img/g/sourdough.jpg" alt="A scored, crusty sourdough loaf" loading="lazy"><figcaption>Sourdough boule</figcaption></figure>
+      <figure><img src="img/g/honey-cake.jpg" alt="A slice of many-layered cake with cream between the layers" loading="lazy"><figcaption>Layered honey cake</figcaption></figure>
+      <figure><img src="img/g/chocolate-almond.jpg" alt="Squares of layered chocolate cake topped with almonds" loading="lazy"><figcaption>Chocolate almond petits fours</figcaption></figure>
+      <figure><img src="img/g/sourdough-at-sea.jpg" alt="A sourdough loaf with the ocean behind it" loading="lazy"><figcaption>Sourdough baked on board</figcaption></figure>
+      <figure><img src="img/g/peach-cake.jpg" alt="A peach upside-down cake with biscuits and cookies behind" loading="lazy"><figcaption>Peach upside-down cake</figcaption></figure>
+      <figure class="more"><img src="img/g/jam-cookies.jpg" alt="Piped butter cookies with jam centers on a baking sheet" loading="lazy"><figcaption>Butter cookies with apricot jam</figcaption></figure>
+      <figure class="more"><img src="img/g/croissants.jpg" alt="A tray of croissants proofing in a yacht galley" loading="lazy"><figcaption>Croissants proofing in the galley</figcaption></figure>
+      <figure class="more"><img src="img/g/apple-crumble.jpg" alt="An apple pie with crumble topping" loading="lazy"><figcaption>Apple crumble pie</figcaption></figure>
+      <figure class="more"><img src="img/g/pumpkin-pie.jpg" alt="A pumpkin pie with a fluted crust" loading="lazy"><figcaption>Pumpkin pie</figcaption></figure>
+      <figure class="more"><img src="img/g/focaccia.jpg" alt="Thick focaccia next to a jar of pesto" loading="lazy"><figcaption>Focaccia with fresh pesto</figcaption></figure>
+      <figure class="more"><img src="img/g/pasta-shapes.jpg" alt="Fresh handmade farfalle, garganelli and other pasta shapes" loading="lazy"><figcaption>Handmade pasta shapes</figcaption></figure>
+    </div>
+    <div class="moreRow"><button class="btn more-btn" data-target="gal2" type="button" aria-expanded="false" aria-controls="gal2">See more baking</button></div>
   </div>
 </section>
 
@@ -166,7 +184,7 @@ a{color:var(--teal-ink)}
       <div class="boat">Guest menu</div>
       <p class="day">A day cruising to Catalina Island</p>
       <div class="course"><h3>Breakfast</h3><p>Avocado toast on house-made sourdough with lemon zest, micro arugula &amp; heirloom tomatoes</p><small>Crispy bacon · Soft scrambled eggs · Roasted potatoes</small><small>Watermelon, pineapple &amp; berries</small></div>
-      <div class="course"><h3>Three-course lunch</h3><p>Passionfruit-mango shrimp ceviche with avocado and cucumber, served with crispy corn tortillas</p><p>Handmade saffron ravioli with ricotta, Dungeness crab and fresh peas</p><p>Grilled lemon-garlic chicken, roasted seasonal vegetables and basmati rice</p></div>
+      <div class="course"><h3>Three-course lunch</h3><p>Passionfruit-mango shrimp ceviche with avocado and cucumber, served with crispy corn tortillas</p><p>Handmade saffron ravioli with ricotta and Dungeness crab</p><p>Grilled lemon-garlic chicken, roasted seasonal vegetables and basmati rice</p></div>
       <div class="course"><h3>Four-course dinner</h3><p>Cheese plate</p><small>An assortment of three cheeses with nuts, dried fruits &amp; condiments</small><p>Roasted carrot &amp; beet salad with citrus, pistachios, feta &amp; champagne vinaigrette</p><p>Ribeye steak au poivre with mashed potatoes and grilled vegetables</p><p>Vanilla bean buttermilk panna cotta with shortbread cookie and fresh berries</p></div>
       <p class="note">Sample menu. Every trip's menu is planned with the owner and guests.</p>
     </article>
@@ -249,7 +267,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);background:va
         <a href="mailto:erica@ericaondeck.com">erica@ericaondeck.com</a>
         <a href="tel:+15033276402">(503) 327-6402</a>
       </div>
-      <div class="btns"><a class="btn solid" href="https://docs.google.com/document/d/158Pqe4o8aRmzY06t6Tx5qXtGqJdc9y7spX4RdPdhl38/edit" target="_blank" rel="noopener">View resume</a></div>
+      <div class="btns"><a class="btn solid" href="https://daniwinson.github.io/ericaondeck/erica-stephensen-resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a></div>
     </div>
   </div>
 </section>
@@ -273,8 +291,8 @@ const vessels=[
  ["Sailah","42'","Lagoon catamaran sailing yacht"],
  ["Campbell's Sloop","34'","Catalina 34 sailing yacht"]
 ];
-const gal=document.getElementById("gal"),mb=document.getElementById("moreBtn");
-mb.addEventListener("click",()=>{const o=gal.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"Show fewer photos":"See more photos";if(!o)gal.scrollIntoView({behavior:"smooth",block:"start"});});
+document.querySelectorAll(".more-btn").forEach(mb=>{const g=document.getElementById(mb.dataset.target),t=mb.textContent;
+mb.addEventListener("click",()=>{const o=g.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"Show fewer":t;if(!o)g.scrollIntoView({behavior:"smooth",block:"start"});});});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("vessels").innerHTML=vessels.map(v=>`<tr${v[3]?' class="now"':''}><td>${esc(v[0])}${v[3]?' <small>(current)</small>':''}</td><td>${esc(v[1])}</td><td>${esc(v[2])}</td></tr>`).join("");
 }
