@@ -57,8 +57,8 @@ a{color:var(--teal-ink)}
 <nav class="nav" aria-label="Main">
   <b>Erica Stephensen</b>
   <div class="links">
-  <a href="#food">Food</a>
   <a href="#about">About</a>
+  <a href="#food">Food</a>
   <a href="#menu">Sample menu</a>
   <a href="#manage">Yacht management</a>
   <a href="#experience">Experience</a>
@@ -73,6 +73,37 @@ a{color:var(--teal-ink)}
     <div class="btns"><a class="btn solid" href="#food">See the food</a><a class="btn ghost" href="#contact">Get in touch</a></div>
   </div>
 </header>
+
+<style>
+.about{background:var(--paper)}
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ab img{border-radius:6px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+.ab h2{margin-bottom:20px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:640px;gap:18px;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+.stats div{font-size:15px;color:var(--soft);line-height:1.35}
+.stats strong{display:block;font:400 clamp(32px,4vw,42px)/1 "DM Serif Display",Georgia,serif;color:var(--ink);margin-bottom:6px;white-space:nowrap}
+.diets{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}
+.diets li{font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.ab img{aspect-ratio:4/3}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap ab">
+    <img src="img/galley.jpg" alt="Erica at work in the galley, pans on the stove and herbs on the board" loading="lazy">
+    <div>
+      <h2>A classically trained chef who also runs the boat</h2>
+      <p>Erica spent 13 years as a Chef Instructor at Le Cordon Bleu, teaching every pastry and baking course from laminated doughs to chocolate showpieces. Before and after that she led bakeries, catering teams and hospital and senior-living kitchens.</p>
+      <p>Today she manages a 73' motor yacht in Newport Beach. She cooks, tends bar and serves guests on board, and between trips she handles maintenance, vendors, crew and accounts. She cooks from scratch across cuisines, from fresh pasta and sourdough to smoked meats and plant-based menus, and plans around every guest's needs.</p>
+      <ul class="diets" aria-label="Specialty diets">
+        <li>Vegan</li><li>Keto</li><li>Gluten-free</li><li>Diabetic</li>
+      </ul>
+      <div class="stats">
+        <div><strong>25+ yrs</strong>in professional kitchens</div>
+        <div><strong>13 yrs</strong>Le Cordon Bleu Chef Instructor</div>
+        <div><strong>4+ yrs</strong>as a Yacht Manager</div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <style>
 .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
@@ -128,36 +159,6 @@ a{color:var(--teal-ink)}
   </div>
 </section>
 
-<style>
-.about{background:var(--paper)}
-.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
-.ab img{border-radius:6px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
-.ab h2{margin-bottom:20px}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px;gap:18px;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
-.stats div{font-size:15px;color:var(--soft);line-height:1.35}
-.stats strong{display:block;font:400 clamp(32px,4vw,42px)/1 "DM Serif Display",Georgia,serif;color:var(--ink);margin-bottom:6px;white-space:nowrap}
-.diets{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}
-.diets li{font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
-@media(max-width:1100px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.ab img{aspect-ratio:4/3}}
-</style>
-<section class="band about" id="about">
-  <div class="wrap ab">
-    <img src="img/galley.jpg" alt="Erica at work in the galley, pans on the stove and herbs on the board" loading="lazy">
-    <div>
-      <h2>A classically trained chef who also runs the boat</h2>
-      <p>Erica spent 13 years as a Chef Instructor at Le Cordon Bleu, teaching every pastry and baking course from laminated doughs to chocolate showpieces. Before and after that she led bakeries, catering teams and hospital and senior-living kitchens.</p>
-      <p>Today she manages a 73' motor yacht in Newport Beach. She cooks, tends bar and serves guests on board, and between trips she handles maintenance, vendors, crew and accounts. She cooks from scratch across cuisines, from fresh pasta and sourdough to smoked meats and plant-based menus, and plans around every guest's needs.</p>
-      <ul class="diets" aria-label="Specialty diets">
-        <li>Vegan</li><li>Keto</li><li>Gluten-free</li><li>Diabetic</li>
-      </ul>
-      <div class="stats">
-        <div><strong>25+ yrs</strong>in professional kitchens</div>
-        <div><strong>13 yrs</strong>Le Cordon Bleu Chef Instructor</div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <style>
 .menuwrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
