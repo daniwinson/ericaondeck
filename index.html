@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erica Stephensen, Yacht Chef</title>
+<meta name="description" content="Erica Stephensen, Yacht Manager and Chef based in Newport Beach, California.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and elegant: a professional chef's portfolio
+   IDEA the guest welcome book and printed menu card left in a yacht's salon
+   PICTURE her own sunset-in-the-marina photo, full-bleed, name in its quiet corner
+   COLOUR teal for the yacht and brand; warm white behind every food photo; sunset apricot accent
+   TYPE DM Serif Display + Figtree
+   LAYOUT full-bleed photo, then food first; on a phone everything stacks in reading order */
+:root{color-scheme:light dark;--bg:light-dark(#fffdfa,#171513);--paper:light-dark(#f7f1e8,#221f1b);--ink:light-dark(#22201d,#f1ece4);--soft:light-dark(#5f5a53,#b9b1a6);--teal:#0e5c5f;--teal-ink:light-dark(#0e5c5f,#7fc8c6);--deep:light-dark(#0b4447,#0c3133);--sun:#e9905e;--line:light-dark(#e6ddd0,#3a352f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:24px}
+p{margin:0 0 1em}
+a{color:var(--teal-ink)}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:62ch;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav b{font:400 22px "DM Serif Display",Georgia,serif;color:var(--teal-ink);margin-right:auto}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
+.nav a:hover,.nav a:focus-visible{color:var(--teal-ink)}
+@media(max-width:700px){.nav .lk{display:none}}
+.hero{position:relative;min-height:min(86svh,820px);display:grid;align-items:end;color:#fff;background:#2a2420}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 88%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,10,.78) 0%,rgba(20,14,10,.25) 45%,rgba(20,14,10,0) 70%)}
+.hero .in{position:relative;z-index:1;padding:clamp(28px,5vw,72px) max(5vw,16px);max-width:760px}
+.hero h1{font-size:clamp(48px,8vw,96px);line-height:1}
+.hero p{font-size:clamp(18px,2vw,22px);margin:14px 0 26px;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.solid{background:var(--teal);color:#fff}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.8);color:#fff}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+</style>
+<nav class="nav" aria-label="Main">
+  <b>Erica Stephensen</b>
+  <a class="lk" href="#food">Food</a>
+  <a class="lk" href="#about">About</a>
+  <a class="lk" href="#menu">Sample menu</a>
+  <a class="lk" href="#manage">Yacht management</a>
+  <a class="lk" href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</nav>
+<header class="hero">
+  <img src="img/hero-sunset.jpg" alt="A charcuterie board on the dining table of a motor yacht at sunset, Newport Harbor outside the windows">
+  <div class="in">
+    <h1>Erica Stephensen</h1>
+    <p>Yacht Manager &amp; Chef · Newport Beach, California</p>
+    <div class="btns"><a class="btn solid" href="#food">See the food</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+  </div>
+</header>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:6px;background:var(--paper);aspect-ratio:4/5}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gal figure:hover img{transform:scale(1.03)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 14px 12px;color:#fff;font-size:15px;line-height:1.3;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,0))}
+@media(max-width:1000px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gal figcaption{font-size:13px;padding:24px 10px 8px}}
+</style>
+<section class="band" id="food">
+  <div class="wrap">
+    <h2>From the galley</h2>
+    <p class="lede">Plated dinners, grazing boards and handmade chocolates, cooked and served aboard private motor yachts in Southern California.</p>
+    <div class="gal">
+      <figure><img src="img/g/rose-pasta.jpg" alt="Pasta shaped into roses on white plates with basil leaves and pesto" loading="lazy"><figcaption>Handmade pasta roses with basil pesto</figcaption></figure>
+      <figure><img src="img/g/scallops-pea.jpg" alt="Seared scallops on bright green pea purée with snap peas" loading="lazy"><figcaption>Seared scallops on sweet pea purée</figcaption></figure>
+      <figure><img src="img/g/tower.jpg" alt="A stacked tower of layered ingredients topped with microgreens, with a citrus sauce" loading="lazy"><figcaption>Layered tower with microgreens and citrus sauce</figcaption></figure>
+      <figure><img src="img/g/heirloom-tomato.jpg" alt="Heirloom tomatoes, mozzarella and basil on a blue ceramic platter" loading="lazy"><figcaption>Heirloom tomato and mozzarella salad</figcaption></figure>
+      <figure><img src="img/g/canape-spoons.jpg" alt="Rows of canapés served on white porcelain spoons" loading="lazy"><figcaption>Canapés on porcelain spoons</figcaption></figure>
+      <figure><img src="img/g/bruschetta.jpg" alt="Tomato bruschetta topped with mozzarella and basil leaves" loading="lazy"><figcaption>Tomato bruschetta with fresh mozzarella and basil</figcaption></figure>
+      <figure><img src="img/g/lamb.jpg" alt="Herb-crusted rack of lamb with roasted mushrooms" loading="lazy"><figcaption>Herb-crusted rack of lamb, wild mushrooms</figcaption></figure>
+      <figure><img src="img/g/tzatziki.jpg" alt="Two bowls of tzatziki with grilled flatbread" loading="lazy"><figcaption>Tzatziki with grilled flatbread</figcaption></figure>
+      <figure><img src="img/g/charcuterie.jpg" alt="Cured meats and cheeses on an olive wood board" loading="lazy"><figcaption>Charcuterie on olive wood</figcaption></figure>
+      <figure><img src="img/g/grazing-platter.jpg" alt="A fruit and cheese platter on the salon table with the harbor behind" loading="lazy"><figcaption>Fruit and cheese grazing platter</figcaption></figure>
+      <figure><img src="img/g/chocolates.jpg" alt="Boxes of handmade chocolates and truffles" loading="lazy"><figcaption>Handmade chocolates and truffles</figcaption></figure>
+      <figure><img src="img/g/catalina-table.jpg" alt="A table set for guests with orange tulips, overlooking Avalon harbor" loading="lazy"><figcaption>Lunch set for guests at Catalina Island</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--paper)}
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ab img{border-radius:6px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+.ab h2{margin-bottom:20px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px;gap:18px;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+.stats div{font-size:15px;color:var(--soft);line-height:1.35}
+.stats strong{display:block;font:400 clamp(32px,4vw,42px)/1 "DM Serif Display",Georgia,serif;color:var(--ink);margin-bottom:6px;white-space:nowrap}
+.diets{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}
+.diets li{font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+@media(max-width:1100px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.ab img{aspect-ratio:4/3}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap ab">
+    <img src="img/galley.jpg" alt="Erica at work in the galley, pans on the stove and herbs on the board" loading="lazy">
+    <div>
+      <h2>A classically trained chef who also runs the boat</h2>
+      <p>Erica spent 13 years as a Chef Instructor at Le Cordon Bleu, teaching every pastry and baking course from laminated doughs to chocolate showpieces. Before and after that she led bakeries, catering teams and hospital and senior-living kitchens.</p>
+      <p>Today she manages a 73' motor yacht in Newport Beach. She cooks, tends bar and serves guests on board, and between trips she handles maintenance, vendors, crew and accounts. She cooks from scratch across cuisines, from fresh pasta and sourdough to smoked meats and plant-based menus, and plans around every guest's needs.</p>
+      <ul class="diets" aria-label="Specialty diets">
+        <li>Vegan</li><li>Keto</li><li>Gluten-free</li><li>Diabetic</li>
+      </ul>
+      <div class="stats">
+        <div><strong>25+ yrs</strong>in professional kitchens</div>
+        <div><strong>13 yrs</strong>Le Cordon Bleu Chef Instructor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.menuwrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:clamp(28px,4vw,56px);text-align:center;box-shadow:0 1px 0 var(--line)}
+.card .boat{font:400 30px "DM Serif Display",Georgia,serif}
+.card .day{color:var(--soft);font-size:15px;margin:4px 0 0}
+.course{padding:22px 0;border-top:1px solid var(--line)}
+.course:first-of-type{margin-top:22px}
+.course h3{font-size:15px;font-family:Figtree,system-ui,sans-serif;font-weight:600;color:var(--teal-ink);letter-spacing:.02em;margin-bottom:8px}
+.course p{margin:0 0 4px;font-family:"DM Serif Display",Georgia,serif;font-size:20px;line-height:1.3}
+.course small{display:block;color:var(--soft);font-size:15px;margin-bottom:6px}
+.course p:not(:first-of-type){margin-top:14px}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+@media(max-width:820px){.menuwrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="menu">
+  <div class="wrap menuwrap">
+    <div>
+      <h2>A day aboard</h2>
+      <p class="lede">Every menu is written for the guests on board: their tastes, their diets and where the boat is headed. Here is the shape of a typical charter day, from coffee at the dock to dessert under the stars.</p>
+      <p class="lede">Provisioning is done fresh before each trip, with fine ingredients sourced from local markets and specialty suppliers.</p>
+    </div>
+    <article class="card" aria-label="Sample guest menu">
+      <div class="boat">Guest menu</div>
+      <p class="day">A day cruising to Catalina Island</p>
+      <div class="course"><h3>Breakfast</h3><p>Avocado toast on house-made sourdough with lemon zest, micro arugula &amp; heirloom tomatoes</p><small>Crispy bacon · Soft scrambled eggs · Roasted potatoes</small><small>Watermelon, pineapple &amp; berries</small></div>
+      <div class="course"><h3>Three-course lunch</h3><p>Passionfruit-mango shrimp ceviche with avocado and cucumber, served with crispy corn tortillas</p><p>Handmade saffron ravioli with ricotta, Dungeness crab and fresh peas</p><p>Grilled lemon-garlic chicken, roasted seasonal vegetables and basmati rice</p></div>
+      <div class="course"><h3>Four-course dinner</h3><p>Cheese plate</p><small>An assortment of three cheeses with nuts, dried fruits &amp; condiments</small><p>Roasted carrot &amp; beet salad with citrus, pistachios, feta &amp; champagne vinaigrette</p><p>Ribeye steak au poivre with mashed potatoes and grilled vegetables</p><p>Vanilla bean buttermilk panna cotta with shortbread cookie and fresh berries</p></div>
+      <p class="note">Sample menu. Every trip's menu is planned with the owner and guests.</p>
+    </article>
+  </div>
+</section>
+
+<style>
+.manage{background:var(--deep);color:#eef6f5}
+.manage .lede{color:#c6dedc}
+.manage h2{color:#fff}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:44px}
+.grid4 div{border-top:2px solid var(--sun);padding-top:18px}
+.grid4 h3{color:#fff;margin-bottom:10px}
+.grid4 ul{margin:0;padding-left:1.1em;color:#d8e9e7;font-size:16px}
+.grid4 li{margin-bottom:6px}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid4{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band manage" id="manage">
+  <div class="wrap">
+    <h2>Beyond the galley</h2>
+    <p class="lede">On a yacht this size one capable person can do the work of several crew positions. Between trips Erica keeps the boat ready, and when guests are aboard she runs everything the Captain doesn't.</p>
+    <div class="grid4">
+      <div><h3>Maintenance &amp; vendors</h3><ul><li>Schedules all maintenance and repairs</li><li>Sources vendors and gets competing quotes</li><li>Oversees mechanics, electricians and plumbers</li><li>Fuel, pump-outs and private dock care</li></ul></div>
+      <div><h3>Accounts &amp; crew</h3><ul><li>Pays invoices and keeps accounts current</li><li>Hires and schedules crew</li><li>Personal assistant to the owner on home projects</li></ul></div>
+      <div><h3>Events &amp; bar</h3><ul><li>Plans events for 100+ guests</li><li>Books catering, music and entertainment</li><li>Leads servers, bartenders and deckhands</li><li>Runs the bar, from purchasing to pouring</li></ul></div>
+      <div><h3>Deck &amp; safety</h3><ul><li>Assists the Captain with docking, mooring and anchoring</li><li>Drives and maintains the tender</li><li>Guest safety briefings and waivers</li><li>Handles Harbor Patrol and Coast Guard boardings</li><li>First responder for onboard emergencies</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.exp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.grounds{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.grounds li{padding:6px 14px;border-radius:999px;background:var(--paper);font-size:15px}
+.vt{width:100%;border-collapse:collapse;font-size:16px}
+.vt th{text-align:left;font-size:14px;font-weight:600;color:var(--soft);padding:0 10px 10px 0;border-bottom:1px solid var(--line)}
+.vt td{padding:11px 10px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.vt td:first-child{font-family:"DM Serif Display",Georgia,serif;font-size:19px}
+.vt td:nth-child(2){white-space:nowrap;font-variant-numeric:tabular-nums}
+.vt tr.now td{color:var(--teal-ink)}
+@media(max-width:820px){.exp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.vt{font-size:14px}.vt td:first-child{font-size:17px}}
+</style>
+<section class="band" id="experience">
+  <div class="wrap exp">
+    <div>
+      <h2>Yacht experience</h2>
+      <p class="lede">Since 2023 Erica has managed M/Y <em>Patron</em>, a 73' Absolute Navetta based in Newport Beach. She has also cooked, served and worked on deck aboard yachts from 34' to 74' along the Southern California coast and into Mexico.</p>
+      <ul class="grounds" aria-label="Cruising grounds"><li>Newport Beach</li><li>Catalina Island</li><li>San Diego</li><li>Ensenada, Mexico</li><li>SoCal beach cities</li></ul>
+    </div>
+    <div class="scroll">
+      <table class="vt">
+        <thead><tr><th>Vessel</th><th>Length</th><th>Builder / type</th></tr></thead>
+        <tbody id="vessels"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--teal);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ct img{border-radius:50%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;width:min(100%,320px);border:4px solid rgba(255,255,255,.25)}
+.ct h2{color:#fff;margin-bottom:14px}
+.ct p{color:#e3f1f0;max-width:56ch}
+.lines{display:grid;gap:10px;margin:24px 0 28px;font-size:19px}
+.lines a{color:#fff;text-underline-offset:4px}
+.contact .btn.solid{background:#fff;color:var(--teal)}
+@media(max-width:700px){.ct{grid-template-columns:minmax(0,1fr)}.ct img{width:200px}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);background:var(--bg);text-align:center}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap ct">
+    <img src="img/portrait.jpg" alt="Portrait of Erica Stephensen aboard a yacht in Newport Harbor" loading="lazy">
+    <div>
+      <h2>Looking for a Yacht Manager &amp; Chef?</h2>
+      <p>Erica is open to private and charter positions in Southern California and beyond. Reach out to talk about your boat, your guests and how she can help.</p>
+      <div class="lines">
+        <a href="mailto:erica@ericaondeck.com">erica@ericaondeck.com</a>
+        <a href="tel:+15033276402">(503) 327-6402</a>
+      </div>
+      <div class="btns"><a class="btn solid" href="https://docs.google.com/document/d/158Pqe4o8aRmzY06t6Tx5qXtGqJdc9y7spX4RdPdhl38/edit" target="_blank" rel="noopener">View resume</a></div>
+    </div>
+  </div>
+</section>
+<footer>Erica Stephensen · Yacht Manager &amp; Chef · Newport Beach, California</footer>
+
+<script>
+{
+const vessels=[
+ ["Patron","73'","Absolute Navetta motor yacht",1],
+ ["Exzellence","74'","Sunseeker motor yacht"],
+ ["Encore","72'","Monte Carlo motor yacht"],
+ ["Beer Money","72'","Riviera motor yacht"],
+ ["Z World","64'","Maori motor yacht"],
+ ["Fattoush","64'","Maori motor yacht"],
+ ["Portofino","56'","Sunseeker motor yacht"],
+ ["One Love","55'","Absolute motor yacht"],
+ ["Quiet Place","52'","Cruisers Yachts motor yacht"],
+ ["Sexxxy Mess","52'","Cruisers Yachts motor yacht"],
+ ["Patricia Ann","47'","Farr sailing yacht"],
+ ["Make It Sweet","46'","Cantius Cruiser motor yacht"],
+ ["Sailah","42'","Lagoon catamaran sailing yacht"],
+ ["Campbell's Sloop","34'","Catalina 34 sailing yacht"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("vessels").innerHTML=vessels.map(v=>`<tr${v[3]?' class="now"':''}><td>${esc(v[0])}${v[3]?' <small>(current)</small>':''}</td><td>${esc(v[1])}</td><td>${esc(v[2])}</td></tr>`).join("");
+}
+</script>
+</body>
+</html>
